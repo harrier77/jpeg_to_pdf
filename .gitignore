@@ -1,0 +1,20 @@
+# Output
+output.pdf
+
+# Temporary pages
+_temp_pages/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
